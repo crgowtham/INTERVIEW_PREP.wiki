@@ -1,3 +1,5 @@
+https://github.com/winterbe/java8-tutorial
+
 Welcome to the first part of my Java 8 Concurrency tutorial. This guide teaches you concurrent programming in Java 8 with easily understood code examples. It's the first part out of a series of tutorials covering the Java Concurrency API. In the next 15 min you learn how to execute code in parallel via threads, tasks and executor services.
 
 Part 1: Threads and Executors
